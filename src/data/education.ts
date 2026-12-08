@@ -13,7 +13,7 @@ export const education: EducationItem[] = [
 		school: "Bennett University",
 		degree: "BTech CSE",
 		period: "2022 - 2026",
-		details: "Ongoing",
+		details: "Graduated in 2026 with a final CGPA of 8.48",
 		logo: "/logos/bennett.png",
 	},
 	{

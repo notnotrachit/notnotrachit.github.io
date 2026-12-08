@@ -552,7 +552,7 @@ Conducted events including the flagship Google Week.
 
 ### **Bennett University**
 *BTech CSE* (2022 - 2026)
-- Ongoing
+- Graduated in 2026 with a final CGPA of 8.48
 
 ### **Sardar Patel Vidyalaya**
 *XI - XII* (2020 - 2022)

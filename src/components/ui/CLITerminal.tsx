@@ -51,7 +51,7 @@ export function CLITerminal() {
                 <p className="text-white/90 leading-relaxed">
                     Hi, I'm <span className="text-cyan-400 font-bold">Rachit</span>. I'm a Full Stack Developer and AI Enthusiast.
                     I love building things that live on the internet, from websites and applications to games and AI models.
-                    Currently studying at <span className="text-yellow-200">Bennett University</span>.
+                    I graduated from <span className="text-yellow-200">Bennett University</span> in 2026.
                 </p>
             </div>
         ),
@@ -199,7 +199,9 @@ export function CLITerminal() {
                         </pre>
                     );
                 case "education.txt":
-                    return "Bennett University - BTech CSE (2022-2026)";
+                    return education
+                        .map(({ school, degree, period, details }) => `${school} - ${degree} (${period}). ${details}`)
+                        .join("\n");
                 case "contact.txt":
                     return (
                         <div className="flex flex-col gap-1 text-white/80">
